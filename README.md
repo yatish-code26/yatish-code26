@@ -1,225 +1,80 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Yatish P — Systems Architect & Product Builder" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img src="./assets/banner-dark.svg" alt="Yatish P — Building AI systems, spatial GIS infrastructure, and developer tools" width="100%" />
+</picture>
 
-<br/>
+### Yatish P
 
-[![Portfolio Web App](https://img.shields.io/badge/Live%20Portfolio-yatish--portfolio.vercel.app-08090C?style=flat-square&logo=vercel&logoColor=38BDF8)](https://yatish-portfolio-pi.vercel.app/)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-@yatish--code26-08090C?style=flat-square&logo=github&logoColor=F8FAFC)](https://github.com/yatish-code26)
-[![LinkedIn Profile](https://img.shields.io/badge/LinkedIn-Yatish%20P-08090C?style=flat-square&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/yatishofficial/)
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-179%20Solved-08090C?style=flat-square&logo=leetcode&logoColor=F59E0B)](https://leetcode.com/u/Yatish-code/)
-[![Verified Email](https://img.shields.io/badge/Email-yatishofficial26@gmail.com-08090C?style=flat-square&logo=gmail&logoColor=10B981)](mailto:yatishofficial26@gmail.com)
+Third-year B.E. AI & ML student at BNM Institute of Technology, Bengaluru, building AI systems and developer tools.
 
-</div>
+Google Student Ambassador (India chapter, 2026 Semester 2, #TeamGemini)
 
-<br/>
-
-<div align="center">
-
-<a href="https://yatish-portfolio-pi.vercel.app/">
-  <img src="./assets/interactive-portal.svg" alt="Launch 3D Developer Experience" width="100%" />
-</a>
+[Portfolio](https://yatish-portfolio-pi.vercel.app) · [GitHub](https://github.com/yatish-code26) · [LinkedIn](https://www.linkedin.com/in/yatishofficial/) · [Email](mailto:yatishofficial26@gmail.com)
 
 </div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%" />
-
-## ⚡ Executive Engineering Dossier
-
-I am a **systems architect and product builder** based in Bengaluru, India. I specialize in engineering complete, resilient technical systems where **autonomous AI reasoning runtimes, cadastral GIS digital public infrastructure, and zero-trust PostgreSQL security** converge.
-
-Rather than stopping at isolated frontend interfaces or disconnected prototype scripts, I design and ship vertically integrated systems: from relational database modeling with PostgreSQL Row Level Security (RLS) to spatial polygon calculus with Shapely and PostGIS, upstream model validation guards in LangChain, and responsive 3D WebGL user interfaces.
 
 ---
 
-## 📊 Live Developer Telemetry & Contribution Summary
+### Selected work
 
-<!-- LIVE_STATS_START -->
-<p align="center">
-  <img src="./assets/live-metrics.svg" alt="Live Verified Developer Telemetry — Yatish P" width="100%" />
-</p>
-
-| Verified Metric | Live Measurement | Verification Authority | Source Link |
+| Project | Outcome | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **LeetCode Solved** | **193 Problems** (76 Easy • 92 Med • 25 Hard) | Official LeetCode GraphQL API | [@Yatish-code](https://leetcode.com/u/Yatish-code/) |
-| **Solving Streak** | **81 Days Active Streak** (192 Active Days) | LeetCode 100-Day & 50-Day Badges | [Profile Badges](https://leetcode.com/u/Yatish-code/) |
-| **Public Systems** | **8 Repositories** (LangChain OSS & Profile Engine) | GitHub REST API | [@yatish-code26](https://github.com/yatish-code26) |
-| **Open Source** | **Active Contributor** (`langchain-anthropic` & `langchain-groq`) | Upstream LangChain Fork | [langchain fork](https://github.com/yatish-code26/langchain) |
-| **Telemetry Cadence** | **Daily Automatic Cron** (via GitHub Actions) | Safe In-Repo Vector SVG Engine | [Workflow Run](https://github.com/yatish-code26/yatish-code26/actions) |
-<!-- LIVE_STATS_END -->
-
-> **Telemetry Update Mechanism:** The metric cards above are generated automatically by a dedicated [GitHub Actions workflow](.github/workflows/update-stats.yml). The workflow runs on a daily schedule, fetches live stats from GitHub and LeetCode, and commits the generated vector card directly to this repository with zero external third-party outages.
+| **RouteX** | Computes deterministic travel disruption recovery plans checked against budgets, Schengen rules, and connection times. | React, TypeScript, Vite, Node.js, Groq, Vitest | [Repository](https://github.com/yatish-code26/Meta-Project) |
+| **FreightGuard** | Audits freight invoices against MSA tariffs with BM25 clause ranking, exact-cents policy checks, and PayPal Payouts settlement. | Python, FastAPI, PayPal Payouts API, SQLite, pytest | [Repository](https://github.com/yatish-code26/PayPal) |
+| **LandStack** | Unifies 11 cadastral governance layers, dual-temporal drone diffing, and 6-role RBAC around ULPIN parcels (SIH 2026 prototype). | FastAPI, Python, Shapely, MapLibre GL JS, React, SQLAlchemy | [Case Study](https://yatish-portfolio-pi.vercel.app/#featured) |
+| **Research Gap Analyzer** | Surfacing under-explored research questions across academic literature; presented at NCETT 2026 (DSCE, 14 March 2026). | Applied AI, Research Synthesis | [Case Study](https://yatish-portfolio-pi.vercel.app/#featured) |
 
 ---
 
-<img src="./assets/divider.svg" width="100%" />
+### Open source
 
-## 🛠️ Systems Engineering Lifecycle
-
-<p align="center">
-  <img src="./assets/engineering-flow.svg" alt="Systems Engineering Lifecycle Diagram" width="100%" />
-</p>
-
-I approach software engineering with an unwavering commitment to **architectural completeness**:
-
-```
-[01. SPECIFICATION] ──► [02. ARCHITECTURE] ──► [03. IMPLEMENTATION]
-         │                       │                        │
-         ▼                       ▼                        ▼
-  Domain Entity Models   Distributed Schemas       React 19 / TypeScript
-  Edge Case Audits       Postgres RLS Policies     FastAPI Core Services
-  Strict API Contracts   Spatial PostGIS Indices   Streaming AI Runtimes
-         │                       │                        │
-         ▼                       ▼                        ▼
-[04. ZERO-TRUST SEC] ─► [05. VERIFICATION]  ──► [06. PRODUCTION]
-         │                       │                        │
-  Row Level Security     Vitest Component Tests    Workbox PWA Caching
-  Server 6-Role RBAC     Parameterized Pytests     Vercel Edge Runtimes
-  Secret Vault Isolation 0 TS Compiler Errors      Immutable Audit Logs
-```
+- **Zulip (`zulip/zulip`) — [PR #40778](https://github.com/zulip/zulip/pull/40778)**: `emoji_picker: Prevent self-closing on touchscreens when keyboard opens` (fixes `#28703`, continues `#40337`; 4 files, +46/-4; closed). Added iPadOS touch detection in `is_mobile`, guarded popover teardown while a child input holds focus, and preserved the emoji picker when the virtual keyboard obscures the reference button.
+- **LangChain (`yatish-code26/langchain`)**: Public study fork of `langchain-ai/langchain` (`master` branch) for inspecting model validation patterns, partner SDK integrations (`langchain-anthropic`, `langchain-groq`), and parameterized `pytest` suites.
+- **Hostel Management System (`thanav-badboy/Hostel-Management-System`)**: Team Java project; authored the Student Management Module ([`Hostel-Management-System-M1`](https://github.com/yatish-code26/Hostel-Management-System-M1)) and contributed integration PRs ([#1](https://github.com/thanav-badboy/Hostel-Management-System/pull/1), [#2](https://github.com/thanav-badboy/Hostel-Management-System/pull/2)).
 
 ---
 
-<img src="./assets/divider.svg" width="100%" />
+### Tech stack
 
-## 🚀 Verified Engineering Highlights
-
-### 🗺️ LandStack — GIS Cadastral Digital Public Infrastructure
-> **Smart India Hackathon (SIH 2026) Master Prototype**
-
-<p align="center">
-  <img src="./assets/landstack-architecture.svg" alt="LandStack GIS Infrastructure Architecture" width="100%" />
-</p>
-
-| Metric | Verified System Specification |
+| Domain | Technologies |
 | :--- | :--- |
-| **System Classification** | Integrated GIS Cadastral Digital Public Infrastructure for Land Administration |
-| **Verified Tech Stack** | FastAPI, Python 3, MapLibre GL JS, Shapely, SQLAlchemy 2.0, React, PostGIS, Pytest |
-| **Architectural Formula** | One Parcel ➔ One Identity (ULPIN) ➔ 11 Regulatory Domain Layers ➔ Unified GIS View |
-| **Guided Scenario** | 5-Step Story Tour modeled on `DEMO-ULPIN-00421` with 3D Volumetric Extrusion View |
-| **Interactive Showcase** | [Explore in 3D Web Application](https://yatish-portfolio-pi.vercel.app/) |
-
-* **Problem Being Solved**: Public land administration across state departments suffers from acute data fragmentation: cadastral revenue maps, sub-registrar transaction deeds, town planning zoning, and municipal permissions reside in isolated silos, causing undetected encroachments and costly land disputes.
-* **Architected Solution**: LandStack establishes an integrated geospatial digital public infrastructure layer linking each unique land parcel identity (ULPIN) to 11 regulatory domains through a canonical command center.
-* **Engineered Subsystems**:
-  * **GIS Parcel Explorer**: High-performance interactive geospatial viewer running **MapLibre GL JS** connected to a **Shapely** computational geometry engine.
-  * **Dual-Temporal Drone Diff Studio**: Interactive temporal comparison comparing 2024 baseline observations with 2026 drone orthomosaics, isolating newly erected physical structure footprints (~850 m²).
-  * **Explainable AI Risk Engine**: A transparent decision-support engine scoring land parcel risk from 0–100 across 6 explicit factors (master plan mismatches, lack of municipal sanction, and eco-buffer proximity).
-  * **Server-Enforced RBAC & Audit Trail**: 6 discrete access roles (`CITIZEN`, `REVENUE_OFFICER`, `PLANNING_OFFICER`, `REGISTRATION_OFFICER`, `ADMIN`, `AUDITOR`) tied to immutable event logs.
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=python" height="24" alt="Python" /> Python, LangChain, Groq, Gemini API, Shapely |
+| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,sqlite" height="24" alt="FastAPI, Node.js, PostgreSQL, SQLite" /> FastAPI, Node.js, PostgreSQL, SQLAlchemy, SQLite |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,ts,tailwind,vite" height="24" alt="React, TypeScript, Tailwind CSS, Vite" /> React, TypeScript, Tailwind CSS, Vite, MapLibre GL JS |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,docker,java,vscode" height="24" alt="Git, Docker, Java, VS Code" /> Git, Docker, pytest, Vitest, Java |
 
 ---
 
-### ⚡ LangChain Ecosystem — Upstream Open Source Contributions
-> **Upstream Partner Package Integration | Active Branch**
+### Competitive programming
 
-<p align="center">
-  <img src="./assets/langchain-architecture.svg" alt="LangChain Open Source Contribution" width="100%" />
-</p>
-
-| Metric | Verified System Specification |
-| :--- | :--- |
-| **Upstream Repositories** | `langchain-ai/langchain` (Fork: [yatish-code26/langchain](https://github.com/yatish-code26/langchain)) |
-| **Active Branch** | `yatish-code26/anthropic/manual-thinking-model-validation` |
-| **Target Packages** | `langchain-anthropic` & `langchain-groq` |
-| **Verified Scope** | Issue #40770 (Thinking Model Validation) & Issue #40771 (Fail-Fast Tool Calling) |
-| **Testing Engine** | Parameterized `pytest` unit test suites, `ruff` formatting, `mypy` typing |
-
-* **Engineering Work**:
-  * **`langchain-anthropic`**: Restricting invalid manual extended thinking token budgets on Claude Opus 4.7/4.8 and Sonnet 5, enforcing adaptive thinking compliance locally before API dispatch.
-  * **`langchain-groq`**: Proposing local fail-fast validation in `ChatGroq.bind_tools()` when `tool_calling=False` (e.g. `allam-2-7b`), preventing unhandled HTTP 400 exceptions from provider APIs.
+- **LeetCode ([@Yatish-code](https://leetcode.com/u/Yatish-code/))**: **187 solved** — 75 Easy / 88 Medium / 24 Hard · 200-Day, 100-Day, and 50-Day 2026 badges.
 
 ---
 
-### 🌐 3D Developer Portfolio Web Application
-> **Independent Standalone Creative Application**
-
-* **Live Deployment:** [yatish-portfolio-pi.vercel.app](https://yatish-portfolio-pi.vercel.app/)
-* **Architecture:** React 19, TypeScript, Three.js, Vite. Features a cinematic 3D procedural developer avatar with kinetic entrance animation, gesture controls, pointer parallax, searchable project explorer, and verified credentials gallery.
-
----
-
-### 📱 Xroot — Self-Evolving On-Device Adaptive AI
-> **On-Device AI Architecture & Research Prototype**
-
-<p align="center">
-  <img src="./assets/xroot-architecture.svg" alt="Xroot On-Device AI Architecture" width="100%" />
-</p>
-
-| Metric | Verified System Specification |
-| :--- | :--- |
-| **Role** | Team Leader (Team Xroot) |
-| **Core Principle** | Observe ➔ Predict ➔ Plan ➔ Execute ➔ Learn (Dynamic Device Compute Balancing) |
-| **Telemetry Factors** | Battery Levels, Thermal Throttling, RAM/NPU Occupancy, Network Latency, Task Urgency |
-
-* **Problem Being Solved**: Mobile AI pipelines are static and unresponsive to changing physical device constraints, causing excessive battery drain and thermal throttling.
-* **Architected Solution**: Designed an adaptive on-device AI scheduling layer that dynamically balances execution between edge quantized models and cloud inference based on real-time device telemetry.
-
----
-
-### 💻 NeuroniX — Personal AI Workstation
-> **Full-Stack Developer Workbench & AI Studio**
-
-<p align="center">
-  <img src="./assets/neuronix-architecture.svg" alt="NeuroniX Architecture" width="100%" />
-</p>
-
-| Metric | Verified System Specification |
-| :--- | :--- |
-| **System Classification** | Personal AI Assistant & Interactive Developer Studio |
-| **Verified Tech Stack** | React 18, TypeScript, Vite, Monaco Code Editor, @dnd-kit, Radix UI, PWA Service Worker |
-| **Core Capabilities** | Multi-domain LLM chat, in-browser Monaco code studio, drag-and-drop folder hierarchy, 12-language voice input |
-
----
-
-<img src="./assets/divider.svg" width="100%" />
-
-## 🧬 Verified Technology Matrix
-
-<p align="center">
-  <img src="./assets/tech-matrix.svg" alt="Verified Technology Matrix" width="100%" />
-</p>
-
-| Architecture Tier | Technologies & Frameworks | Applied Capabilities |
-| :--- | :--- | :--- |
-| **AI & Intelligence** | `Google Gemini API`, `Groq / Llama Core`, `LangChain SDKs`, `Claude Models` | Real-time streaming AI companions, adaptive thinking validation, fail-fast tool guards |
-| **Client & WebGL** | `React 19`, `TypeScript`, `Three.js`, `Vite`, `Tailwind CSS`, `Radix UI` | Raycaster 3D scenes, responsive design systems, Monaco editor integration, 0 TS errors |
-| **Backend & Cloud** | `FastAPI`, `Python 3`, `PostgreSQL`, `Row Level Security`, `Supabase` | Zero-Trust Row Level Security (RLS), RESTful APIs, relational schema design, 6-role RBAC |
-| **GIS & Geospatial** | `MapLibre GL JS`, `Shapely`, `PostGIS concepts` | Spatial polygon intersection calculations, cadastral parcel mapping, dual-temporal satellite change diffing |
-| **Testing & Quality** | `Vitest`, `Pytest`, `React Testing Library`, `ESLint`, `Ruff`, `Mypy` | Strict 0 TypeScript errors gate, asynchronous test runners, static type analysis, parameterized unit testing |
-
----
-
-<img src="./assets/divider.svg" width="100%" />
-
-## 🏆 Verified Credentials & Hackathons
-
-Every credential listed below is grounded in verified institutional documentation and official competition records:
-
-* 🥇 **Smart India Hackathon (SIH 2026)**: Architected **LandStack** master prototype, an integrated GIS Digital Public Infrastructure layer uniting 11 regulatory governance layers with drone change detection.
-* 🏆 **Adobe Hackathon Challenge**: Official Certificate of Participation for rapid creative tooling interface engineering under timed competition constraints.
-* ☁️ **Microsoft Learn Certified: Generative AI & Cloud Architecture**: Completed formal technical certification covering Generative AI model architectures, Azure cloud computing pipelines, and scalable ML workflows (`yatishp-6204`).
-* 💻 **Prodothon Dec 2024 Product Sprint**: Official Certificate of Participation for rapid product flow synthesis, state machine architecture, and zero-defect frontend execution.
-* 🛡️ **Fundamentals of Cryptography**: Verified Academic Certification in symmetric/asymmetric ciphers, public-key infrastructure (PKI), and SHA hash verification.
-* 🔒 **Fundamentals of Information Security**: Verified Academic Certification in the CIA triad, least-privilege authorization, and row-level data boundary security.
-* ⚡ **Browser Battle & HackDay 1.0**: Official Certificates of Participation for high-performance web interface prototyping and zero-latency DOM execution.
-* 🎯 **LeetCode Problem Solving Milestones**: **100-Day Problem Solving Badge 2026**, **50-Days Badge 2026**, March DCC & August DCC badges with **179 verified solved problems**.
-
----
-
-## 📬 Transmission Channels & Contact
-
-Interested in discussing full-stack product architecture, AI systems, GIS public infrastructure, or open-source collaboration?
-
-* **Live Portfolio:** [yatish-portfolio-pi.vercel.app](https://yatish-portfolio-pi.vercel.app/)
-* **LinkedIn Profile:** [linkedin.com/in/yatishofficial](https://www.linkedin.com/in/yatishofficial/)
-* **GitHub Profile:** [@yatish-code26](https://github.com/yatish-code26)
-* **LeetCode Profile:** [@Yatish-code](https://leetcode.com/u/Yatish-code/)
-* **Direct Email:** [yatishofficial26@gmail.com](mailto:yatishofficial26@gmail.com)
-* **Location:** Bengaluru, Karnataka, India (IST / UTC +5:30)
+### GitHub stats
 
 <div align="center">
-  <br/>
-  <sub>The Digital Universe • Engineered with precision by <a href="https://github.com/yatish-code26">Yatish P</a></sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yatish-code26&show_icons=true&bg_color=0D0F14&title_color=22D3EE&icon_color=6366F1&text_color=F4F5F7&border_color=1E293B&hide_border=false" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=yatish-code26&show_icons=true&bg_color=FFFFFF&title_color=4F46E5&icon_color=0891B2&text_color=0F172A&border_color=E2E8F0&hide_border=false" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yatish-code26&show_icons=true&bg_color=0D0F14&title_color=22D3EE&icon_color=6366F1&text_color=F4F5F7&border_color=1E293B&hide_border=false" alt="Yatish P GitHub stats" height="165" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yatish-code26&background=0D0F14&border=1E293B&ring=6366F1&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=A1A8B8&currStreakNum=F4F5F7&sideNums=F4F5F7&dates=7B8498" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=yatish-code26&background=FFFFFF&border=E2E8F0&ring=4F46E5&fire=0891B2&currStreakLabel=0891B2&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+  <img src="https://streak-stats.demolab.com?user=yatish-code26&background=0D0F14&border=1E293B&ring=6366F1&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=A1A8B8&currStreakNum=F4F5F7&sideNums=F4F5F7&dates=7B8498" alt="Yatish P GitHub streak" height="165" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=yatish-code26&bg_color=0D0F14&color=A1A8B8&line=6366F1&point=22D3EE&area=true&area_color=6366F1&hide_border=false&border_color=1E293B" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=yatish-code26&bg_color=FFFFFF&color=475569&line=4F46E5&point=0891B2&area=true&area_color=4F46E5&hide_border=false&border_color=E2E8F0" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yatish-code26&bg_color=0D0F14&color=A1A8B8&line=6366F1&point=22D3EE&area=true&area_color=6366F1&hide_border=false&border_color=1E293B" alt="Yatish P contribution graph" width="100%" />
+</picture>
+
 </div>
