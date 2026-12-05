@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" width="580" height="220" role="img" aria-label="FreightGuard — Freight invoice audit, BM25 MSA ranking, exact-cents checks &amp; PayPal Payouts.">
+  <defs>
+    <linearGradient id="card-bg-light-freightguard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="card-top-light-freightguard" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+  </defs>
+  <rect width="580" height="220" rx="16" fill="url(#card-bg-light-freightguard)" />
+  <rect x="0.5" y="0.5" width="579" height="219" rx="15.5" fill="none" stroke="#CBD5E1" />
+  <rect x="28" y="1" width="120" height="2" rx="1" fill="url(#card-top-light-freightguard)" opacity="0.85" />
+
+  <text x="28" y="42" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">FINTECH &amp; AUDIT SYSTEMS</text>
+  <text x="28" y="74" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700">FreightGuard</text>
+  <text x="28" y="106" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Freight invoice audit, BM25 MSA ranking,</text>
+  <text x="28" y="128" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">exact-cents checks &amp; PayPal Payouts.</text>
+
+  <g transform="translate(28, 166)">
+    <rect x="0" y="0" width="65.6" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="32.8" y="16" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Python</text>
+    <rect x="73.6" y="0" width="73.19999999999999" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="110.19999999999999" y="16" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">FastAPI</text>
+    <rect x="154.79999999999998" y="0" width="96" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="202.79999999999998" y="16" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PayPal API</text>
+    <rect x="258.79999999999995" y="0" width="65.6" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="291.59999999999997" y="16" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">SQLite</text>
+    <rect x="332.4" y="0" width="65.6" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+      <text x="365.2" y="16" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">pytest</text>
+  </g>
+
+  <g transform="translate(430, 34)">
+    
+      <rect x="0" y="0" width="120" height="120" rx="14" fill="#F8FAFC" stroke="#CBD5E1" />
+      <rect x="18" y="24" width="84" height="8" rx="4" fill="#CBD5E1" />
+      <rect x="18" y="44" width="60" height="8" rx="4" fill="#CBD5E1" />
+      <rect x="18" y="64" width="72" height="8" rx="4" fill="#4F46E5" opacity="0.6" />
+      <path d="M 28 92 L 42 104 L 84 74" fill="none" stroke="#0891B2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90" stroke-dashoffset="90">
+        <animate attributeName="stroke-dashoffset" values="90;0;0;90" dur="3.6s" repeatCount="indefinite" />
+      </path>
+  </g>
+</svg>

@@ -1,46 +1,42 @@
-name: Update Profile Stats & Telemetry
+name: Update Profile Stats
 
 on:
   schedule:
-    # Runs daily at midnight UTC
-    - cron: '0 0 * * *'
+    - cron: '0 2 * * *'
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths-ignore:
-      - 'README.md'
-      - 'assets/live-metrics.svg'
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: true
 
 permissions:
   contents: write
 
 jobs:
-  sync-stats:
+  update-stats:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js Runtime
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '20'
 
-      - name: Fetch Live Telemetry & Regenerate Vector Assets
+      - name: Regenerate stat SVGs and activity feed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          node scripts/update-stats.js
+        run: node scripts/update-stats.mjs
 
-      - name: Commit & Push Changes
+      - name: Commit updated stats
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add assets/live-metrics.svg README.md
+          git add assets/stat-*.svg assets/heatmap-*.svg README.md
           if git diff --staged --quiet; then
-            echo "No telemetry changes detected. Clean working tree."
+            echo "No changes to commit."
           else
-            git commit -m "chore(telemetry): auto-sync live profile metrics [skip ci]"
+            git commit -m "chore(stats): update profile metrics and activity [skip ci]"
             git push
           fi

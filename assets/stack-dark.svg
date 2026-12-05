@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Technology stack marquee">
+  <defs>
+    <linearGradient id="mq-fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="8%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="92%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <mask id="mq-mask-dark">
+      <rect width="1200" height="132" fill="url(#mq-fade-dark)" />
+    </mask>
+  </defs>
+  <rect width="1200" height="132" rx="16" fill="#07080A" stroke="#1E2433" />
+  <g mask="url(#mq-mask-dark)">
+    <g>
+      <g><rect x="0" y="20" width="101.2" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="15" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="26" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Python 3</text>
+      <rect x="115.2" y="20" width="92.80000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="130.2" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="141.2" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">FastAPI</text>
+      <rect x="222" y="20" width="109.60000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="237" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="248" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">LangChain</text>
+      <rect x="345.6" y="20" width="67.6" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="360.6" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="371.6" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Groq</text>
+      <rect x="427.20000000000005" y="20" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="442.20000000000005" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="453.20000000000005" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Gemini API</text>
+      <rect x="559.2" y="20" width="92.80000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="574.2" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="585.2" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Shapely</text>
+      <rect x="666" y="20" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="681" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="692" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">SQLAlchemy</text>
+      <rect x="798" y="20" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="813" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="824" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">PostgreSQL</text>
+      <rect x="930" y="20" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="945" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="956" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">SQLite</text></g>
+      <g transform="translate(1028.4, 0)"><rect x="0" y="20" width="101.2" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="15" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="26" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Python 3</text>
+      <rect x="115.2" y="20" width="92.80000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="130.2" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="141.2" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">FastAPI</text>
+      <rect x="222" y="20" width="109.60000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="237" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="248" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">LangChain</text>
+      <rect x="345.6" y="20" width="67.6" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="360.6" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="371.6" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Groq</text>
+      <rect x="427.20000000000005" y="20" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="442.20000000000005" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="453.20000000000005" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Gemini API</text>
+      <rect x="559.2" y="20" width="92.80000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="574.2" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="585.2" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Shapely</text>
+      <rect x="666" y="20" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="681" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="692" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">SQLAlchemy</text>
+      <rect x="798" y="20" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="813" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="824" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">PostgreSQL</text>
+      <rect x="930" y="20" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="945" cy="38" r="3.5" fill="#22D3EE" />
+        <text x="956" y="43" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">SQLite</text></g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1028.4 0" dur="28s" repeatCount="indefinite" />
+    </g>
+    <g>
+      <g><rect x="0" y="74" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="15" cy="92" r="3.5" fill="#6366F1" />
+        <text x="26" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">TypeScript</text>
+      <rect x="132" y="74" width="76" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="147" cy="92" r="3.5" fill="#6366F1" />
+        <text x="158" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">React</text>
+      <rect x="222" y="74" width="67.6" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="237" cy="92" r="3.5" fill="#6366F1" />
+        <text x="248" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Vite</text>
+      <rect x="303.6" y="74" width="134.8" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="318.6" cy="92" r="3.5" fill="#6366F1" />
+        <text x="329.6" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Tailwind CSS</text>
+      <rect x="452.40000000000003" y="74" width="92.80000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="467.40000000000003" cy="92" r="3.5" fill="#6366F1" />
+        <text x="478.40000000000003" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Node.js</text>
+      <rect x="559.2" y="74" width="126.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="574.2" cy="92" r="3.5" fill="#6366F1" />
+        <text x="585.2" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">MapLibre GL</text>
+      <rect x="699.6" y="74" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="714.6" cy="92" r="3.5" fill="#6366F1" />
+        <text x="725.6" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">pytest</text>
+      <rect x="798" y="74" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="813" cy="92" r="3.5" fill="#6366F1" />
+        <text x="824" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Vitest</text>
+      <rect x="896.4" y="74" width="67.6" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="911.4" cy="92" r="3.5" fill="#6366F1" />
+        <text x="922.4" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Java</text>
+      <rect x="978" y="74" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="993" cy="92" r="3.5" fill="#6366F1" />
+        <text x="1004" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Docker</text></g>
+      <g transform="translate(1076.4, 0)"><rect x="0" y="74" width="118" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="15" cy="92" r="3.5" fill="#6366F1" />
+        <text x="26" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">TypeScript</text>
+      <rect x="132" y="74" width="76" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="147" cy="92" r="3.5" fill="#6366F1" />
+        <text x="158" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">React</text>
+      <rect x="222" y="74" width="67.6" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="237" cy="92" r="3.5" fill="#6366F1" />
+        <text x="248" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Vite</text>
+      <rect x="303.6" y="74" width="134.8" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="318.6" cy="92" r="3.5" fill="#6366F1" />
+        <text x="329.6" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Tailwind CSS</text>
+      <rect x="452.40000000000003" y="74" width="92.80000000000001" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="467.40000000000003" cy="92" r="3.5" fill="#6366F1" />
+        <text x="478.40000000000003" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Node.js</text>
+      <rect x="559.2" y="74" width="126.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="574.2" cy="92" r="3.5" fill="#6366F1" />
+        <text x="585.2" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">MapLibre GL</text>
+      <rect x="699.6" y="74" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="714.6" cy="92" r="3.5" fill="#6366F1" />
+        <text x="725.6" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">pytest</text>
+      <rect x="798" y="74" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="813" cy="92" r="3.5" fill="#6366F1" />
+        <text x="824" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Vitest</text>
+      <rect x="896.4" y="74" width="67.6" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="911.4" cy="92" r="3.5" fill="#6366F1" />
+        <text x="922.4" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Java</text>
+      <rect x="978" y="74" width="84.4" height="36" rx="10" fill="#0D0F14" stroke="#1E2433" />
+        <circle cx="993" cy="92" r="3.5" fill="#6366F1" />
+        <text x="1004" y="97" fill="#F4F5F7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Docker</text></g>
+      <animateTransform attributeName="transform" type="translate" from="-1076.4 0" to="0 0" dur="32s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>
