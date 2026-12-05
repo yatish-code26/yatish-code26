@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Footer wave">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs>
+    <linearGradient id="wave-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" rx="16" fill="#0D0F14" stroke="#1E2433" />
+  <path fill="url(#wave-grad-dark)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,74 C240,42 420,104 640,70 C860,36 1020,96 1200,66 L1200,120 L0,120 Z;
+              M0,64 C240,98 420,38 640,74 C860,102 1020,46 1200,76 L1200,120 L0,120 Z;
+              M0,74 C240,42 420,104 640,70 C860,36 1020,96 1200,66 L1200,120 L0,120 Z" />
+  </path>
+  <text x="600" y="48" text-anchor="middle" fill="#F4F5F7" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600">
+    Bengaluru, India · Open to AI &amp; systems engineering collaborations
+  </text>
+</svg>

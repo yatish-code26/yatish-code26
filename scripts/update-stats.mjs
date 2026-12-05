@@ -4,8 +4,9 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const ASSETS_DIR = path.join(ROOT, 'assets');
+const ASSETS_DIR = path.join(ROOT, 'assets', 'generated');
 const README_PATH = path.join(ROOT, 'README.md');
+fs.mkdirSync(ASSETS_DIR, { recursive: true });
 
 const GH_USER = 'yatish-code26';
 const LC_USER = 'Yatish-code';
@@ -207,8 +208,13 @@ async function fetchGitHub() {
     if (activityItems.length >= 5) break;
   }
 
+  const excludedRepos = new Set([
+    'yatish-code26/hostel-management-system',
+    'yatish-code26/hostel-management-room-module',
+    'yatish-code26/sih-gov',
+  ]);
   const pushedRepos = (Array.isArray(recentRepos) ? recentRepos : [])
-    .filter((r) => !r.private)
+    .filter((r) => !r.private && !excludedRepos.has((r.full_name || '').toLowerCase()))
     .slice(0, 4)
     .map((r) => `[\`${r.name}\`](${r.html_url})`);
 
@@ -250,6 +256,7 @@ function renderLeetCodeSvg(themeName, t, lc) {
   const hBar = Math.max(8, (lc.hard / lc.total) * barMax);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210" role="img" aria-label="LeetCode stats: ${lc.total} solved">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   <rect width="580" height="210" rx="16" fill="${t.surface}" stroke="${t.border}" />
   <text x="26" y="34" fill="${t.amber}" font-family="${FONT_MONO}" font-size="11" font-weight="600">LEETCODE · @${LC_USER}</text>
   <rect x="384" y="18" width="170" height="24" rx="12" fill="${t.surfaceElevated}" stroke="${t.border}" />
@@ -405,6 +412,7 @@ function renderHeatmapSvg(themeName, t, days) {
   ).join('\n  ');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="1200" height="196" role="img" aria-label="Contribution heatmap">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   <rect width="1200" height="196" rx="16" fill="${t.surface}" stroke="${t.border}" />
   <text x="76" y="30" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="12" font-weight="600">CONTRIBUTION HEATMAP (PAST 52 WEEKS)</text>
   <text x="1120" y="30" text-anchor="end" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="11">Less ▸ More</text>

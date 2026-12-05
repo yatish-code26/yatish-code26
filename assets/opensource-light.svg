@@ -1,41 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Open source contributions: Zulip PR 40778 and LangChain fork">
-  <defs>
-    <linearGradient id="os-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#F1F5F9" />
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="190" rx="16" fill="url(#os-bg-light)" />
-  <rect x="0.5" y="0.5" width="1199" height="189" rx="15.5" fill="none" stroke="#CBD5E1" />
-
-  <!-- Animated Git Graph Motif -->
-  <g transform="translate(36, 36)">
-    <line x1="14" y1="16" x2="14" y2="104" stroke="#4F46E5" stroke-width="2.5" />
-    <path d="M 14 44 C 42 44, 42 74, 14 74" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-dasharray="90" stroke-dashoffset="90">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 195" width="1200" height="195" role="img" aria-label="Open source spotlight: Zulip PR 40778">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect width="1200" height="195" rx="16" fill="#FFFFFF" stroke="#CBD5E1" />
+  <g transform="translate(38, 38)">
+    <line x1="14" y1="16" x2="14" y2="108" stroke="#4F46E5" stroke-width="2.5" />
+    <path d="M 14 44 C 42 44, 42 76, 14 76" fill="none" stroke="#0891B2" stroke-width="2.5" stroke-dasharray="90" stroke-dashoffset="90">
       <animate attributeName="stroke-dashoffset" values="90;0;0;90" dur="4.5s" repeatCount="indefinite" />
     </path>
     <circle cx="14" cy="16" r="5.5" fill="#4F46E5" />
-    <circle cx="34" cy="59" r="5" fill="#0891B2">
+    <circle cx="34" cy="60" r="5" fill="#0891B2">
       <animate attributeName="r" values="4.5;6.5;4.5" dur="2.5s" repeatCount="indefinite" />
     </circle>
-    <circle cx="14" cy="104" r="5.5" fill="#D97706" />
+    <circle cx="14" cy="108" r="5.5" fill="#D97706" />
   </g>
 
-  <!-- Left: Zulip PR #40778 -->
-  <text x="108" y="44" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">ZULIP / ZULIP · PR #40778 · CLOSED (4 FILES, +46/-4)</text>
-  <text x="108" y="76" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17.5" font-weight="700">emoji_picker: Prevent self-closing on touchscreens when keyboard opens</text>
-  <text x="108" y="106" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Fixes #28703 (continues #40337). Added iPadOS touch detection in is_mobile, guarded popover teardown</text>
-  <text x="108" y="128" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">when child input holds focus, and kept the emoji picker visible when virtual keyboards hide its anchor.</text>
+  <text x="108" y="46" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">ZULIP / ZULIP · PR #40778 · CLOSED · 4 FILES CHANGED (+46 / -4)</text>
+  <text x="108" y="78" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700">emoji_picker: Prevent self-closing on touchscreens when keyboard opens</text>
+  <text x="108" y="108" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Fixes #28703 (continues #40337). Added iPadOS touch detection in is_mobile, guarded popover teardown</text>
+  <text x="108" y="130" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">while a child input holds focus, and preserved the emoji picker when virtual keyboards obscure its anchor.</text>
 
-  <line x1="790" y1="28" x2="790" y2="162" stroke="#CBD5E1" stroke-width="1" />
-
-  <!-- Right: LangChain Study Fork -->
-  <text x="820" y="44" fill="#4F46E5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">YATISH-CODE26 / LANGCHAIN · STUDY FORK</text>
-  <text x="820" y="76" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700">LangChain Partner SDK Study</text>
-  <text x="820" y="106" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Public fork of langchain-ai/langchain (master)</text>
-  <text x="820" y="128" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">exploring Anthropic/Groq validation &amp; pytest.</text>
-  <rect x="820" y="144" width="142" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
-  <text x="891" y="160" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">langchain-anthropic</text>
-  <rect x="972" y="144" width="124" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
-  <text x="1034" y="160" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">langchain-groq</text>
+  <rect x="108" y="148" width="110" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+  <text x="163" y="164" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">TypeScript</text>
+  <rect x="228" y="148" width="124" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+  <text x="290" y="164" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">util.test.cjs</text>
+  <rect x="362" y="148" width="112" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
+  <text x="418" y="164" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Popper / Tippy</text>
 </svg>
