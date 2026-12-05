@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Yatish P — Building AI systems and developer tools">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="Yatish P — Building AI systems and developer tools">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   <defs>
     <linearGradient id="hero-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F8FAFC" />
       <stop offset="55%" stop-color="#FFFFFF" />
       <stop offset="100%" stop-color="#EFF6FF" />
     </linearGradient>
-
     <linearGradient id="shimmer-light" x1="0%" y1="0%" x2="200%" y2="0%">
       <stop offset="0%" stop-color="#0F172A" />
       <stop offset="35%" stop-color="#0F172A" />
@@ -13,140 +13,148 @@
       <stop offset="65%" stop-color="#4F46E5" />
       <stop offset="80%" stop-color="#0F172A" />
       <stop offset="100%" stop-color="#0F172A" />
-      <animate attributeName="x1" values="-100%;100%;-100%" dur="8s" repeatCount="indefinite" />
-      <animate attributeName="x2" values="100%;300%;100%" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="x1" values="-100%;100%;-100%" dur="7.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%;100%" dur="7.5s" repeatCount="indefinite" />
     </linearGradient>
-
     <linearGradient id="accent-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#4F46E5" />
       <stop offset="65%" stop-color="#0891B2" />
       <stop offset="100%" stop-color="#D97706" />
     </linearGradient>
-
-    <radialGradient id="aurora-1-light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.14" />
+    <radialGradient id="aur1-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
     </radialGradient>
-
-    <radialGradient id="aurora-2-light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.14" />
+    <radialGradient id="aur2-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#0891B2" stop-opacity="0" />
     </radialGradient>
-
-    <radialGradient id="grid-fade-light" cx="50%" cy="48%" r="55%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    <radialGradient id="aur3-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0" />
     </radialGradient>
-    <mask id="grid-mask-light">
-      <rect width="1200" height="420" fill="url(#grid-fade-light)" />
+    <linearGradient id="pgrid-fade-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.2" />
+    </linearGradient>
+    <mask id="pgrid-mask-light">
+      <rect x="0" y="210" width="1200" height="250" fill="url(#pgrid-fade-light)" />
     </mask>
-
-    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(15,23,42,0.06)" stroke-width="1" />
-    </pattern>
-
     <filter id="grain-light" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise" />
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" />
       <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.035 0" />
     </filter>
-
     <clipPath id="typewriter-light">
-      <rect x="76" y="210" width="920" height="40">
-        <animate attributeName="width" from="120" to="920" dur="1.6s" begin="0s" fill="freeze" />
+      <rect x="76" y="214" width="940" height="44">
+        <animate attributeName="width" from="160" to="940" dur="1.8s" begin="0s" fill="freeze" />
       </rect>
     </clipPath>
   </defs>
 
-  <rect width="1200" height="420" rx="20" fill="url(#hero-bg-light)" />
+  <rect width="1200" height="460" rx="22" fill="url(#hero-bg-light)" />
 
-  <!-- Drifting Aurora Blobs -->
-  <circle cx="240" cy="110" r="280" fill="url(#aurora-1-light)">
-    <animate attributeName="cx" values="240;330;210;240" dur="14s" repeatCount="indefinite" />
-    <animate attributeName="cy" values="110;155;95;110" dur="11s" repeatCount="indefinite" />
+  <!-- Layered Drifting Auroras -->
+  <circle cx="240" cy="120" r="300" fill="url(#aur1-light)">
+    <animate attributeName="cx" values="240;360;200;240" dur="15s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="120;170;95;120" dur="12s" repeatCount="indefinite" />
   </circle>
-  <circle cx="960" cy="300" r="300" fill="url(#aurora-2-light)">
-    <animate attributeName="cx" values="960;860;1010;960" dur="16s" repeatCount="indefinite" />
-    <animate attributeName="cy" values="300;240;320;300" dur="13s" repeatCount="indefinite" />
+  <circle cx="960" cy="300" r="320" fill="url(#aur2-light)">
+    <animate attributeName="cx" values="960;840;1020;960" dur="18s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="300;230;330;300" dur="14s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="620" cy="70" r="220" fill="url(#aur3-light)">
+    <animate attributeName="cx" values="620;700;560;620" dur="20s" repeatCount="indefinite" />
   </circle>
 
-  <!-- Subtle Animated Grid -->
-  <g mask="url(#grid-mask-light)">
-    <rect width="1200" height="420" fill="url(#grid-light)">
-      <animateTransform attributeName="transform" type="translate" values="0,0;40,40;0,0" dur="24s" repeatCount="indefinite" />
-    </rect>
+  <!-- Perspective Grid -->
+  <g mask="url(#pgrid-mask-light)">
+    <line x1="408" y1="220" x2="-180" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="440" y1="220" x2="-50" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="472" y1="220" x2="80" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="504" y1="220" x2="210" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="536" y1="220" x2="340" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="568" y1="220" x2="470" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="600" y1="220" x2="600" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="632" y1="220" x2="730" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="664" y1="220" x2="860" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="696" y1="220" x2="990" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="728" y1="220" x2="1120" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="760" y1="220" x2="1250" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="792" y1="220" x2="1380" y2="460" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="0" y1="245" x2="1200" y2="245" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="0" y1="275" x2="1200" y2="275" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="0" y1="315" x2="1200" y2="315" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="0" y1="365" x2="1200" y2="365" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
+    <line x1="0" y1="420" x2="1200" y2="420" stroke="rgba(15,23,42,0.07)" stroke-width="1" />
   </g>
 
-  <!-- Subtle Grain -->
-  <rect width="1200" height="420" rx="20" filter="url(#grain-light)" opacity="0.6" />
+  <!-- Grain -->
+  <rect width="1200" height="460" rx="22" filter="url(#grain-light)" opacity="0.55" />
 
-  <!-- Floating Particles -->
-  <g fill="#0891B2">
-    <circle cx="910" cy="95" r="2.2" opacity="0.45">
-      <animate attributeName="cy" values="95;75;95" dur="5s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="5s" repeatCount="indefinite" />
+  <!-- Floating Particles & Light Orbs -->
+  <g>
+    <circle cx="920" cy="96" r="2.5" fill="#0891B2" opacity="0.5">
+      <animate attributeName="cy" values="96;72;96" dur="5.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="5.2s" repeatCount="indefinite" />
     </circle>
-    <circle cx="1040" cy="150" r="1.8" opacity="0.35">
-      <animate attributeName="cy" values="150;125;150" dur="6.5s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.15;0.6;0.15" dur="6.5s" repeatCount="indefinite" />
+    <circle cx="1050" cy="148" r="2" fill="#4F46E5" opacity="0.5">
+      <animate attributeName="cy" values="148;120;148" dur="6.4s" repeatCount="indefinite" />
     </circle>
-    <circle cx="980" cy="240" r="2.5" fill="#4F46E5" opacity="0.45">
-      <animate attributeName="cy" values="240;215;240" dur="7s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="7s" repeatCount="indefinite" />
+    <circle cx="990" cy="240" r="3" fill="#0891B2" opacity="0.45">
+      <animate attributeName="cy" values="240;212;240" dur="7.2s" repeatCount="indefinite" />
     </circle>
-    <circle cx="1110" cy="280" r="1.6" fill="#D97706" opacity="0.45">
-      <animate attributeName="cy" values="280;258;280" dur="4.8s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.2;0.65;0.2" dur="4.8s" repeatCount="indefinite" />
+    <circle cx="1105" cy="292" r="2" fill="#D97706" opacity="0.55">
+      <animate attributeName="cy" values="292;266;292" dur="4.8s" repeatCount="indefinite" />
     </circle>
-    <circle cx="845" cy="310" r="1.8" opacity="0.3">
-      <animate attributeName="cy" values="310;288;310" dur="5.8s" repeatCount="indefinite" />
+    <circle cx="860" cy="340" r="1.8" fill="#4F46E5" opacity="0.4">
+      <animate attributeName="cy" values="340;318;340" dur="5.8s" repeatCount="indefinite" />
     </circle>
   </g>
 
-  <!-- Glass Card Border -->
-  <rect x="0.5" y="0.5" width="1199" height="419" rx="19.5" fill="none" stroke="#CBD5E1" />
+  <rect x="0.5" y="0.5" width="1199" height="459" rx="21.5" fill="none" stroke="#CBD5E1" />
 
-  <!-- Top Eyebrow & Accent Bar -->
-  <rect x="76" y="72" width="72" height="4" rx="2" fill="url(#accent-grad-light)" />
-  <text x="164" y="79" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.2">
+  <!-- Eyebrow -->
+  <rect x="76" y="74" width="76" height="4" rx="2" fill="url(#accent-grad-light)" />
+  <text x="168" y="81" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.2">
     @YATISH-CODE26 · BENGALURU, INDIA
   </text>
 
-  <!-- Shimmering Name -->
-  <text x="76" y="168" fill="url(#shimmer-light)" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="72" font-weight="800" letter-spacing="-2">
+  <!-- Shimmering Name + Animated Glowing Underline -->
+  <text x="76" y="172" fill="url(#shimmer-light)" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.2">
     Yatish P
   </text>
+  <rect x="76" y="190" width="290" height="3" rx="1.5" fill="url(#accent-grad-light)" opacity="0.85">
+    <animate attributeName="width" values="180;310;180" dur="5s" repeatCount="indefinite" />
+  </rect>
 
   <!-- Typewriter Positioning Line -->
   <g clip-path="url(#typewriter-light)">
-    <text x="76" y="236" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="400">
+    <text x="76" y="244" fill="#475569" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="400">
       Third-year B.E. AI &amp; ML student at BNMIT building AI systems &amp; developer tools.
     </text>
   </g>
-  <rect x="76" y="218" width="2" height="22" fill="#0891B2" opacity="0.9">
-    <animate attributeName="x" from="76" to="804" dur="2.2s" begin="0.2s" fill="freeze" />
-    <animate attributeName="opacity" values="0.9;0;0.9" dur="1s" repeatCount="indefinite" />
-  </rect>
 
-  <!-- Credential Badge Row -->
-  <g transform="translate(76, 294)">
-    <rect x="0" y="0" width="332" height="38" rx="19" fill="#F1F5F9" stroke="#CBD5E1" />
-    <circle cx="20" cy="19" r="4" fill="#0891B2">
-      <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite" />
+  <!-- Credential Badges (no Google logo) -->
+  <g transform="translate(76, 316)">
+    <rect x="0" y="0" width="332" height="40" rx="20" fill="#F1F5F9" stroke="#CBD5E1" />
+    <circle cx="20" cy="20" r="4" fill="#0891B2">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
     </circle>
-    <text x="34" y="24" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
+    <text x="34" y="25" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
       Google Student Ambassador · #TeamGemini
     </text>
 
-    <rect x="348" y="0" width="256" height="38" rx="19" fill="#F1F5F9" stroke="#CBD5E1" />
-    <circle cx="368" cy="19" r="4" fill="#4F46E5" />
-    <text x="382" y="24" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
-      Meta Global AI Developer 2026
+    <rect x="348" y="0" width="328" height="40" rx="20" fill="#F1F5F9" stroke="#CBD5E1" />
+    <circle cx="368" cy="20" r="4" fill="#4F46E5" />
+    <text x="382" y="25" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
+      Meta Global AI Developer Hackathon 2026
     </text>
 
-    <rect x="620" y="0" width="194" height="38" rx="19" fill="#F1F5F9" stroke="#CBD5E1" />
-    <circle cx="640" cy="19" r="4" fill="#D97706" />
-    <text x="654" y="24" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
-      NCETT 2026 Presenter
+    <rect x="692" y="0" width="194" height="40" rx="20" fill="#F1F5F9" stroke="#CBD5E1" />
+    <circle cx="712" cy="20" r="4" fill="#D97706" />
+    <text x="726" y="25" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
+      NCETT 2026 presenter
     </text>
   </g>
 </svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 186" width="1200" height="186" role="img" aria-label="Engineering journey timeline">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs>
+    <linearGradient id="tl-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#0891B2" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="186" rx="16" fill="#FFFFFF" stroke="#CBD5E1" />
+  <line x1="90" y1="98" x2="1110" y2="98" stroke="#CBD5E1" stroke-width="2" />
+  <line x1="90" y1="98" x2="1110" y2="98" stroke="url(#tl-grad-light)" stroke-width="2.5" stroke-dasharray="1020" stroke-dashoffset="1020">
+    <animate attributeName="stroke-dashoffset" from="1020" to="0" dur="2.2s" fill="freeze" />
+  </line>
+  
+    <g transform="translate(110, 98)">
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" stroke="#4F46E5" stroke-width="3">
+        <animate attributeName="r" values="6.5;9;6.5" dur="3.4s" begin="0.00s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="-24" text-anchor="middle" fill="#4F46E5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">DEC 2024</text>
+      <text x="0" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Prodothon</text>
+      <text x="0" y="48" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">48h Product Sprint</text>
+    </g>
+
+    <g transform="translate(305, 98)">
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" stroke="#0891B2" stroke-width="3">
+        <animate attributeName="r" values="6.5;9;6.5" dur="3.4s" begin="0.45s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="-24" text-anchor="middle" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">2025 – 2026</text>
+      <text x="0" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Hostel Java</text>
+      <text x="0" y="48" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Student Module M1</text>
+    </g>
+
+    <g transform="translate(500, 98)">
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" stroke="#D97706" stroke-width="3">
+        <animate attributeName="r" values="6.5;9;6.5" dur="3.4s" begin="0.90s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="-24" text-anchor="middle" fill="#D97706" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">MAR 2026</text>
+      <text x="0" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">NCETT 2026</text>
+      <text x="0" y="48" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Research Gap Analyzer</text>
+    </g>
+
+    <g transform="translate(695, 98)">
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" stroke="#0891B2" stroke-width="3">
+        <animate attributeName="r" values="6.5;9;6.5" dur="3.4s" begin="1.35s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="-24" text-anchor="middle" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">2026</text>
+      <text x="0" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">RouteX &amp; FreightGuard</text>
+      <text x="0" y="48" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Meta AI &amp; PayPal API</text>
+    </g>
+
+    <g transform="translate(890, 98)">
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" stroke="#4F46E5" stroke-width="3">
+        <animate attributeName="r" values="6.5;9;6.5" dur="3.4s" begin="1.80s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="-24" text-anchor="middle" fill="#4F46E5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">2026 S2</text>
+      <text x="0" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Google Ambassador</text>
+      <text x="0" y="48" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">#TeamGemini India</text>
+    </g>
+
+    <g transform="translate(1085, 98)">
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" stroke="#D97706" stroke-width="3">
+        <animate attributeName="r" values="6.5;9;6.5" dur="3.4s" begin="2.25s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="-24" text-anchor="middle" fill="#D97706" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">2026</text>
+      <text x="0" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Open Source</text>
+      <text x="0" y="48" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Zulip PR #40778</text>
+    </g>
+</svg>

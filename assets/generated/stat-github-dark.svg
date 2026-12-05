@@ -6,11 +6,11 @@
       <text x="40" y="102" fill="#22D3EE" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">2,488</text>
   <rect x="296" y="56" width="254" height="58" rx="10" fill="#13161E" stroke="#1E2433" />
       <text x="310" y="78" fill="#7B8498" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">PUBLIC REPOS</text>
-      <text x="310" y="102" fill="#6366F1" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">8</text>
+      <text x="310" y="102" fill="#6366F1" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">7</text>
   <rect x="26" y="126" width="254" height="58" rx="10" fill="#13161E" stroke="#1E2433" />
       <text x="40" y="148" fill="#7B8498" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">PULL REQUESTS</text>
-      <text x="40" y="172" fill="#F4F5F7" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">4</text>
+      <text x="40" y="172" fill="#F4F5F7" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">5</text>
   <rect x="296" y="126" width="254" height="58" rx="10" fill="#13161E" stroke="#1E2433" />
       <text x="310" y="148" fill="#7B8498" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">MERGED PRS</text>
-      <text x="310" y="172" fill="#F59E0B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">3</text>
+      <text x="310" y="172" fill="#F59E0B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">4</text>
 </svg>

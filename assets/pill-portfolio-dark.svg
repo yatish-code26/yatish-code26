@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 40" width="176" height="40" role="img" aria-label="Portfolio">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   <defs>
-    <linearGradient id="pill-accent-dark-Portfolio" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="pill-acc-dark-Portfolio" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6366F1" />
       <stop offset="100%" stop-color="#22D3EE" />
     </linearGradient>
@@ -13,5 +14,5 @@
   <circle cx="154" cy="20" r="3" fill="#22D3EE">
     <animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite" />
   </circle>
-  <rect x="28" y="37" width="120" height="1.5" rx="0.75" fill="url(#pill-accent-dark-Portfolio)" opacity="0.6" />
+  <rect x="28" y="37" width="120" height="1.5" rx="0.75" fill="url(#pill-acc-dark-Portfolio)" opacity="0.65" />
 </svg>
