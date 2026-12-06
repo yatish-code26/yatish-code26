@@ -89,11 +89,11 @@ Forks: [yatish-code26/zulip](https://github.com/yatish-code26/zulip) · [yatish-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-activity-light.svg" /><img src="./assets/header-activity-dark.svg" alt="Latest Activity" width="100%" /></picture>
 
 <!-- ACTIVITY:START -->
+- `2026-12-05` · PR (merged) [#2](https://github.com/yatish-code26/yatish-code26/pull/2) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
+- `2026-12-05` · PR (opened) [#2](https://github.com/yatish-code26/yatish-code26/pull/2) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
 - `2026-12-05` · PR (merged) [#1](https://github.com/yatish-code26/yatish-code26/pull/1) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
 - `2026-12-05` · PR (opened) [#1](https://github.com/yatish-code26/yatish-code26/pull/1) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
 - `2026-11-22` · PR (opened) [#40778](https://github.com/zulip/zulip/pull/40778) in [`zulip/zulip`](https://github.com/zulip/zulip): Pull request
-- `2026-11-21` · PR (merged) [#2](https://github.com/thanav-badboy/Hostel-Management-System/pull/2) in [`thanav-badboy/Hostel-Management-System`](https://github.com/thanav-badboy/Hostel-Management-System): Pull request
-- `2026-11-21` · PR (opened) [#2](https://github.com/thanav-badboy/Hostel-Management-System/pull/2) in [`thanav-badboy/Hostel-Management-System`](https://github.com/thanav-badboy/Hostel-Management-System): Pull request
 
 **Recently pushed:** [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`Hostel-Management-System-M1`](https://github.com/yatish-code26/Hostel-Management-System-M1) · [`PayPal`](https://github.com/yatish-code26/PayPal) · [`Meta-Project`](https://github.com/yatish-code26/Meta-Project)
 <!-- ACTIVITY:END -->
