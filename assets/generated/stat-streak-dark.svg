@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210" role="img" aria-label="Commit streak: 0 current, 50 longest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210" role="img" aria-label="Commit streak: 2 current, 50 longest">
   <rect width="580" height="210" rx="16" fill="#0D0F14" stroke="#1E2433" />
   <text x="26" y="34" fill="#6366F1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">COMMIT CADENCE · LAST 365 DAYS</text>
 
   <g transform="translate(26, 56)">
     <rect x="0" y="0" width="166" height="126" rx="12" fill="#13161E" stroke="#1E2433" />
     <text x="83" y="34" text-anchor="middle" fill="#7B8498" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">CURRENT STREAK</text>
-    <text x="83" y="84" text-anchor="middle" fill="#22D3EE" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800">0</text>
+    <text x="83" y="84" text-anchor="middle" fill="#22D3EE" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800">2</text>
     <text x="83" y="108" text-anchor="middle" fill="#A1A8B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">days</text>
 
     <rect x="180" y="0" width="166" height="126" rx="12" fill="#13161E" stroke="#1E2433" />
@@ -15,7 +15,7 @@
 
     <rect x="360" y="0" width="168" height="126" rx="12" fill="#13161E" stroke="#1E2433" />
     <text x="444" y="34" text-anchor="middle" fill="#7B8498" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">ACTIVE DAYS</text>
-    <text x="444" y="84" text-anchor="middle" fill="#F59E0B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800">296</text>
+    <text x="444" y="84" text-anchor="middle" fill="#F59E0B" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800">298</text>
     <text x="444" y="108" text-anchor="middle" fill="#A1A8B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">in past year</text>
   </g>
 </svg>
