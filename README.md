@@ -89,13 +89,13 @@ Forks: [yatish-code26/zulip](https://github.com/yatish-code26/zulip) · [yatish-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-activity-light.svg" /><img src="./assets/header-activity-dark.svg" alt="Latest Activity" width="100%" /></picture>
 
 <!-- ACTIVITY:START -->
+- `2026-12-23` · PR (opened) [#31947](https://github.com/sympy/sympy/pull/31947) in [`sympy/sympy`](https://github.com/sympy/sympy): Pull request
 - `2026-12-19` · PR (merged) [#3544](https://github.com/npmx-dev/npmx.dev/pull/3544) in [`npmx-dev/npmx.dev`](https://github.com/npmx-dev/npmx.dev): Pull request
 - `2026-12-18` · PR (opened) [#3544](https://github.com/npmx-dev/npmx.dev/pull/3544) in [`npmx-dev/npmx.dev`](https://github.com/npmx-dev/npmx.dev): Pull request
 - `2026-12-05` · PR (merged) [#2](https://github.com/yatish-code26/yatish-code26/pull/2) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
 - `2026-12-05` · PR (opened) [#2](https://github.com/yatish-code26/yatish-code26/pull/2) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
-- `2026-12-05` · PR (merged) [#1](https://github.com/yatish-code26/yatish-code26/pull/1) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
 
-**Recently pushed:** [`npmx.dev`](https://github.com/yatish-code26/npmx.dev) · [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`Hostel-Management-System-M1`](https://github.com/yatish-code26/Hostel-Management-System-M1) · [`PayPal`](https://github.com/yatish-code26/PayPal)
+**Recently pushed:** [`sympy`](https://github.com/yatish-code26/sympy) · [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`PayPal`](https://github.com/yatish-code26/PayPal) · [`Meta-Project`](https://github.com/yatish-code26/Meta-Project)
 <!-- ACTIVITY:END -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" alt="" width="100%" /></picture>
