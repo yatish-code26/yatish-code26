@@ -95,7 +95,7 @@ Forks: [yatish-code26/zulip](https://github.com/yatish-code26/zulip) · [yatish-
 - `2026-12-18` · PR (opened) [#3544](https://github.com/npmx-dev/npmx.dev/pull/3544) in [`npmx-dev/npmx.dev`](https://github.com/npmx-dev/npmx.dev): Pull request
 - `2026-12-05` · PR (merged) [#2](https://github.com/yatish-code26/yatish-code26/pull/2) in [`yatish-code26/yatish-code26`](https://github.com/yatish-code26/yatish-code26): Pull request
 
-**Recently pushed:** [`sympy`](https://github.com/yatish-code26/sympy) · [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`PayPal`](https://github.com/yatish-code26/PayPal) · [`Meta-Project`](https://github.com/yatish-code26/Meta-Project)
+**Recently pushed:** [`click`](https://github.com/yatish-code26/click) · [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`sympy`](https://github.com/yatish-code26/sympy) · [`PayPal`](https://github.com/yatish-code26/PayPal)
 <!-- ACTIVITY:END -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" alt="" width="100%" /></picture>
