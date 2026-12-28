@@ -8,35 +8,35 @@
   <text x="26" y="34" fill="#0891B2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">LANGUAGES · PUBLIC REPOS</text>
   <g transform="translate(26, 56)" clip-path="url(#lang-clip-light)">
     <rect x="0" y="0" width="528" height="12" rx="6" fill="#F1F5F9" />
-    <rect x="0.0" y="0" width="272.6" height="12" fill="#4F46E5">
-      <animate attributeName="width" from="0" to="272.6" dur="1s" fill="freeze" />
+    <rect x="0.0" y="0" width="300.6" height="12" fill="#4F46E5">
+      <animate attributeName="width" from="0" to="300.6" dur="1s" fill="freeze" />
     </rect>
-    <rect x="272.6" y="0" width="120.9" height="12" fill="#0891B2">
-      <animate attributeName="width" from="0" to="120.9" dur="1s" fill="freeze" />
+    <rect x="300.6" y="0" width="152.3" height="12" fill="#0891B2">
+      <animate attributeName="width" from="0" to="152.3" dur="1s" fill="freeze" />
     </rect>
-    <rect x="393.6" y="0" width="105.7" height="12" fill="#D97706">
-      <animate attributeName="width" from="0" to="105.7" dur="1s" fill="freeze" />
+    <rect x="452.9" y="0" width="59.1" height="12" fill="#D97706">
+      <animate attributeName="width" from="0" to="59.1" dur="1s" fill="freeze" />
     </rect>
-    <rect x="499.3" y="0" width="16.5" height="12" fill="#10B981">
-      <animate attributeName="width" from="0" to="16.5" dur="1s" fill="freeze" />
+    <rect x="512.0" y="0" width="9.2" height="12" fill="#10B981">
+      <animate attributeName="width" from="0" to="9.2" dur="1s" fill="freeze" />
     </rect>
-    <rect x="515.8" y="0" width="12.2" height="12" fill="#8B5CF6">
-      <animate attributeName="width" from="0" to="12.2" dur="1s" fill="freeze" />
+    <rect x="521.2" y="0" width="6.8" height="12" fill="#8B5CF6">
+      <animate attributeName="width" from="0" to="6.8" dur="1s" fill="freeze" />
     </rect>
   </g>
   <circle cx="32" cy="100" r="5" fill="#4F46E5" />
-      <text x="46" y="104" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">TypeScript</text>
-      <text x="266" y="104" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">51.6%</text>
+      <text x="46" y="104" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Python</text>
+      <text x="266" y="104" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">56.9%</text>
   <circle cx="300" cy="100" r="5" fill="#0891B2" />
-      <text x="314" y="104" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Python</text>
-      <text x="534" y="104" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">22.9%</text>
+      <text x="314" y="104" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">TypeScript</text>
+      <text x="534" y="104" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">28.8%</text>
   <circle cx="32" cy="130" r="5" fill="#D97706" />
       <text x="46" y="134" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">JavaScript</text>
-      <text x="266" y="134" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">20.0%</text>
+      <text x="266" y="134" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">11.2%</text>
   <circle cx="300" cy="130" r="5" fill="#10B981" />
       <text x="314" y="134" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">CSS</text>
-      <text x="534" y="134" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">3.1%</text>
+      <text x="534" y="134" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">1.7%</text>
   <circle cx="32" cy="160" r="5" fill="#8B5CF6" />
       <text x="46" y="164" fill="#0F172A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">HTML</text>
-      <text x="266" y="164" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">2.3%</text>
+      <text x="266" y="164" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">1.3%</text>
 </svg>
