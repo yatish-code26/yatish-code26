@@ -89,13 +89,13 @@ Forks: [yatish-code26/zulip](https://github.com/yatish-code26/zulip) · [yatish-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/header-activity-light.svg" /><img src="./assets/header-activity-dark.svg" alt="Latest Activity" width="100%" /></picture>
 
 <!-- ACTIVITY:START -->
+- `2026-12-29` · PR (opened) [#7062](https://github.com/optuna/optuna/pull/7062) in [`optuna/optuna`](https://github.com/optuna/optuna): Pull request
 - `2026-12-27` · PR (opened) [#1289](https://github.com/python-control/python-control/pull/1289) in [`python-control/python-control`](https://github.com/python-control/python-control): Pull request
 - `2026-12-25` · PR (opened) [#31970](https://github.com/sympy/sympy/pull/31970) in [`sympy/sympy`](https://github.com/sympy/sympy): Pull request
 - `2026-12-23` · PR (opened) [#31947](https://github.com/sympy/sympy/pull/31947) in [`sympy/sympy`](https://github.com/sympy/sympy): Pull request
 - `2026-12-19` · PR (merged) [#3544](https://github.com/npmx-dev/npmx.dev/pull/3544) in [`npmx-dev/npmx.dev`](https://github.com/npmx-dev/npmx.dev): Pull request
-- `2026-12-18` · PR (opened) [#3544](https://github.com/npmx-dev/npmx.dev/pull/3544) in [`npmx-dev/npmx.dev`](https://github.com/npmx-dev/npmx.dev): Pull request
 
-**Recently pushed:** [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`python-control`](https://github.com/yatish-code26/python-control) · [`sympy`](https://github.com/yatish-code26/sympy) · [`click`](https://github.com/yatish-code26/click)
+**Recently pushed:** [`optuna`](https://github.com/yatish-code26/optuna) · [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`python-control`](https://github.com/yatish-code26/python-control) · [`sympy`](https://github.com/yatish-code26/sympy)
 <!-- ACTIVITY:END -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" alt="" width="100%" /></picture>
