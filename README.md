@@ -95,7 +95,7 @@ Forks: [yatish-code26/zulip](https://github.com/yatish-code26/zulip) · [yatish-
 - `2026-12-25` · PR (opened) [#31970](https://github.com/sympy/sympy/pull/31970) in [`sympy/sympy`](https://github.com/sympy/sympy): Pull request
 - `2026-12-23` · PR (opened) [#31947](https://github.com/sympy/sympy/pull/31947) in [`sympy/sympy`](https://github.com/sympy/sympy): Pull request
 
-**Recently pushed:** [`MONAI`](https://github.com/yatish-code26/MONAI) · [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`optuna`](https://github.com/yatish-code26/optuna) · [`python-control`](https://github.com/yatish-code26/python-control)
+**Recently pushed:** [`yatish-code26`](https://github.com/yatish-code26/yatish-code26) · [`MONAI`](https://github.com/yatish-code26/MONAI) · [`optuna`](https://github.com/yatish-code26/optuna) · [`python-control`](https://github.com/yatish-code26/python-control)
 <!-- ACTIVITY:END -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" alt="" width="100%" /></picture>
